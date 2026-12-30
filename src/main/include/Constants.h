@@ -208,7 +208,10 @@ namespace AutonomousRoutine {
     }
 
 }//namespace AutonomousRoutine
-
+namespace LEDConstants{
+    constexpr int kLEDsPort = 0;
+    constexpr int kNumLEDs = 60;
+}
 namespace AprilTags{
     namespace Hub{
         constexpr int kRedCenter = 10;

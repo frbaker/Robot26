@@ -21,6 +21,7 @@
 #include "subsystems/Shooter.h"
 #include "subsystems/Climber.h"
 #include "subsystems/Intake.h"
+#include "subsystems/LEDs.h"
 
 /**
  * This class is where the bulk of the robot should be declared.  Since
@@ -55,6 +56,7 @@ class RobotContainer {
   ShooterSubsystem m_shooter;
   ClimberSubsystem m_climber;
   IntakeSubsystem m_intake;
+  LEDsSubsystem m_leds;
 
   // The chooser for the autonomous routines
   frc::SendableChooser<std::string> m_chooser;
